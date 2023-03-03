@@ -6,7 +6,7 @@ pie title Pets adopted by volunteers
     "Rats" : 15
 
 ```
- ```json
+<script src='lolo'>
    const myvar = "hello"
    module.exports.response = response = ()=>{mycode here}
- ```
+<\script>
