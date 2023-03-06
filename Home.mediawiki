@@ -10,7 +10,7 @@ pie title Pets adopted by volunteers
    const myvar="hello"
    module.exports.response = response = ()=>{mycode here}
 ```
-
+```js
 <script>
   const ctx = document.getElementById('myChart');
 
@@ -33,4 +33,4 @@ pie title Pets adopted by volunteers
     }
   });
 </script>
- 
+``` 
