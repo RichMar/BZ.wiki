@@ -6,7 +6,7 @@ Body zachrany CR
 
 pie title Body záchrany v OSM
 
-    "Celkový počet bodů záchrany" : 1100
+    "Celkový počet bodů záchrany" : 1730
     "Body záchrany v OSM" : 441
     "Body s problémovou REF hodnotou" : 17
 
