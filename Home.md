@@ -1,6 +1,6 @@
 # Body záchrany ČR
 ```mermaid
-pie title Pets adopted by volunteers
+pie title Body záchrany v OSM
     "Celkový počet bodů záchrany" : 2171
     "Body záchrany v OSM" : 441
     "Body s problémovou REF hodnotou" : 17
