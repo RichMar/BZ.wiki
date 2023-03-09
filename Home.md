@@ -14,7 +14,7 @@ gantt
     axisFormat %s
 
     section Baseline
-    This PR (3781) (6.170M)   : 0, 6170460
+    This PR (3781) (6.170M)   : 1
     master (5.970M)   : 0, 5969974
     benchmarks/2.23.0 (6.211M)   : 0, 6211402
     benchmarks/2.9.0 (6.225M)   : 0, 6224510
