@@ -6,15 +6,15 @@ Body zachrany CR
 
 pie title Body záchrany v OSM
 
-    "Chybějící body" : 1730
-    "Body záchrany v OSM" : 441
-    "Body s problémovou REF hodnotou" : 17
+    "Chybějící body" : 1728
+    "Body záchrany v OSM" : 443
+    "Body s problémovou REF hodnotou" : 16
 
 ```
 Bodů celkem: 2171
 
-"Chybějící body" : 1730
+"Chybějící body" : 1728
 
-"Body záchrany v OSM" : 441
+"Body záchrany v OSM" : 443
 
-"Body s problémovou REF hodnotou" : 17
+"Body s problémovou REF hodnotou" : 16
