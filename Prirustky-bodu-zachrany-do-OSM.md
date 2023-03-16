@@ -1,6 +1,6 @@
 ```mermaid
 gantt
-    title Throughput Linux x64 (Total requests) 
+    title Přírůstek bodů záchrany 
     todayMarker off
     dateFormat  X
     axisFormat %s
