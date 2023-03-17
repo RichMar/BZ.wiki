@@ -11,7 +11,7 @@ gantt
 
     section 8.3.2023
     2   : 0, 2
-<<<<<<< HEAD
+
 
     section 4.3.2023
     5   : 0, 5
@@ -69,11 +69,11 @@ gantt
 
     section 14.2.2023
     0   : 0, 0
-=======
+
  
     section 13.03.2023
     2    : 0, 2
->>>>>>> 8b10862ba9f326d3d3aecbdd7544da8df9667bec
+
 
     section 13.03.2023
     2    : 0, 2
