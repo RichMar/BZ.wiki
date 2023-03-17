@@ -13,7 +13,7 @@ pie title Body záchrany v OSM
 ```
 Bodů celkem: 2171
 
-Chybějící body : **1728**
+Chybějící body : 1728
 
 Body záchrany v OSM : 443
 
