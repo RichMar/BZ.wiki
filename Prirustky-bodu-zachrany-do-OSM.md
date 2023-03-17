@@ -1,24 +1,17 @@
 ```mermaid
 gantt
-    title Throughput Linux x64 (Total requests) 
+    title Přírůstek bodů záchrany 
     todayMarker off
     dateFormat  X
     axisFormat %s
 
-    section 9.3.2023
-    2   : 0, 2
+   
+    section 7.3.2023
+    3   : 0, 3
 
     section 8.3.2023
-    5   : 0, 5
-
-    section 7.3.2023
-    1    : 0, 1
-
-    section 6.3.2023
-    0   : 0, 0
-
-    section 5.3.2023
     2   : 0, 2
+<<<<<<< HEAD
 
     section 4.3.2023
     5   : 0, 5
@@ -76,6 +69,11 @@ gantt
 
     section 14.2.2023
     0   : 0, 0
+=======
+ 
+    section 13.03.2023
+    2    : 0, 2
+>>>>>>> 8b10862ba9f326d3d3aecbdd7544da8df9667bec
 
     section 13.03.2023
     2    : 0, 2

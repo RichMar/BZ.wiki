@@ -11,3 +11,10 @@ pie title Body záchrany v OSM
     "Body s problémovou REF hodnotou" : 16
 
 ```
+Bodů celkem: 2171
+
+"Chybějící body" : 1728
+
+"Body záchrany v OSM" : 443
+
+"Body s problémovou REF hodnotou" : 16
