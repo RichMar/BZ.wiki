@@ -18,3 +18,6 @@ Chybějící body : 1728
 Body záchrany v OSM : 443
 
 Body s problémovou REF hodnotou : 16
+
+
+
