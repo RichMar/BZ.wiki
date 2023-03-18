@@ -4,20 +4,20 @@ Body záchrany ČR
 
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#FF0000', 'pie2': '#00FF00', 'pie3': '#000080'}}}%%
 
-pie title Body záchrany v OSM
+p444
 
-    "Chybějící body" : 1728
-    "Body záchrany v OSM" : 443
-    "Body s problémovou REF hodnotou" : 16
+    "Chybějící body" : 1727
+    "Body záchrany v OSM" : 444
+    "Body s problémovou REF hodnotou" : 20
 
 ```
 Bodů celkem: 2171
 
-Chybějící body : 1728
+Chybějící body : 1727
 
-Body záchrany v OSM : 443
+Body záchrany v OSM : 444
 
-Body s problémovou REF hodnotou : 16
+Body s problémovou REF hodnotou : 20
 
 
 

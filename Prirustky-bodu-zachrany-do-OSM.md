@@ -15,4 +15,7 @@ gantt
     section xxxxx
     2   : 0, 2
 
+    section 18.03.2023
+    1    : 0, 1
+
 ```
