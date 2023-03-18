@@ -4,7 +4,7 @@ Body záchrany ČR
 
 %%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#FF0000', 'pie2': '#00FF00', 'pie3': '#000080'}}}%%
 
-p444
+pie title Body záchrany v OSM
 
     "Chybějící body" : 1727
     "Body záchrany v OSM" : 444
