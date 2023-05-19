@@ -6,16 +6,16 @@ Body záchrany ČR
 
 pie title Body záchrany v OSM
 
-    "Chybějící body" : 1686
-    "Body záchrany v OSM" : 485
+    "Chybějící body" : 1685
+    "Body záchrany v OSM" : 486
     "Body s problémovou REF hodnotou" : 12
 
 ```
 Bodů celkem: 2171
 
-Chybějící body : 1686
+Chybějící body : 1685
 
-Body záchrany v OSM : 485
+Body záchrany v OSM : 486
 
 Body s problémovou REF hodnotou : 12
 
