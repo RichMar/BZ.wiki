@@ -8,7 +8,10 @@ pie title Body zÃ¡chrany v OSM
 
     "ChybÄ›jÃ­cÃ­ body" : 1305
     "Body zÃ¡chrany v OSM" : 866
-    "Body s problÃ©movou REF hodnotou" : 1808
+DEBUG NALEZEN REF üµDEK: DEBUG NALEZEN REF üµDEK: "Body s problÃ©movou REF hodnotou" : 1808
+DEBUG NALEZEN REF üµDEK: 19
+DEBUG NALEZEN REF üµDEK: "Body s problÃ©movou REF hodnotou" : 19
+    "Body s problÃ©movou REF hodnotou" : 19
 
 ```
 BodÅ¯ celkem: 2171
@@ -17,7 +20,10 @@ ChybÄ›jÃ­cÃ­ body : 1305
 
 Body zÃ¡chrany v OSM : 866
 
-Body s problÃ©movou REF hodnotou : 1808
+DEBUG NALEZEN REF üµDEK: DEBUG NALEZEN REF üµDEK: Body s problÃ©movou REF hodnotou : 1808
+DEBUG NALEZEN REF üµDEK: 19
+DEBUG NALEZEN REF üµDEK: Body s problÃ©movou REF hodnotou : 19
+Body s problÃ©movou REF hodnotou : 19
 
 
 
