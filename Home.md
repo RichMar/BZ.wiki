@@ -18,9 +18,7 @@ pie title Body záchrany v OSM
 
     "Body záchrany v OSM" : 866
 
-    "Body s problémovou REF hodnotou" : 1808
-
-
+    "Body s problémovou REF hodnotou" : 19
 
 ```
 
