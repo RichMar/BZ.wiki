@@ -14,11 +14,11 @@ pie title Body záchrany v OSM
 
 
 
-    "Chybějící body" : 1305
+    "Chybějící body" : 1303
 
-    "Body záchrany v OSM" : 866
+    "Body záchrany v OSM" : 868
 
-    "Body s problémovou REF hodnotou" : 19
+    "Body s problémovou REF hodnotou" : 1840
 
 ```
 
@@ -26,8 +26,8 @@ Bodů celkem: 2171
 
 
 
-Chybějící body : 1305
+Chybějící body : 1303
 
 
 
-Body záchrany v OSM : 866
+Body záchrany v OSM : 868
