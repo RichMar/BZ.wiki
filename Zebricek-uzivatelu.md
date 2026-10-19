@@ -1,116 +1,116 @@
-# Žebříček přispěvatelů do OSM
+# Žebříček přispěvatelů do OSM podle operátorů
 
-Tento žebříček automaticky sleduje uživatele, kteří do OpenStreetMap přidali body záchrany ČR.
+Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělené podle správců/operátorů.
 
-| Pořadí | Uživatelské jméno / Editor | Počet bodů |
-| :--- | :--- | ---: |
-| 1 | tkk | 560 |
-| 2 | VladaC | 470 |
-| 3 | VSA_ | 170 |
-| 4 | lenochod | 163 |
-| 5 | mahdi1234 | 80 |
-| 6 | sannorra | 74 |
-| 7 | Milancer | 69 |
-| 8 | MariĂˇn Kyral | 15 |
-| 9 | meses | 15 |
-| 10 | Spratek | 14 |
-| 11 | michalfabik | 10 |
-| 12 | Petr SlavĂ­ÄŤek | 8 |
-| 13 | Lugiaa | 8 |
-| 14 | MC79 | 7 |
-| 15 | DvornĂ˝ | 7 |
-| 16 | APneunzehn74 | 7 |
-| 17 | Kate MihĂˇlikovĂˇ | 7 |
-| 18 | Minimalis | 6 |
-| 19 | abejorro34 | 6 |
-| 20 | szydzio | 6 |
-| 21 | Milan KerĹˇlĂˇger | 5 |
-| 22 | Jiri Podhorecky | 5 |
-| 23 | pos513 | 5 |
-| 24 | majkaz_imports | 4 |
-| 25 | LiMr | 4 |
-| 26 | onovy | 4 |
-| 27 | Mirek Soukup | 3 |
-| 28 | ironspock | 3 |
-| 29 | Thartek | 3 |
-| 30 | urk | 3 |
-| 31 | m_p_13 | 2 |
-| 32 | Pathetos | 2 |
-| 33 | malenki | 2 |
-| 34 | griba | 2 |
-| 35 | filip-hejsek | 2 |
-| 36 | nmimn | 2 |
-| 37 | chisrep | 2 |
-| 38 | OndĹ™ej Lopatka | 2 |
-| 39 | Miroslav SuchĂ˝ | 2 |
-| 40 | kiwichickenmusician | 2 |
-| 41 | Ä�uro JiĹ™Ă­ | 2 |
-| 42 | xpisar | 2 |
-| 43 | Michal PolĂˇĹˇek | 2 |
-| 44 | tom3133 | 2 |
-| 45 | Pontiac_CZ | 2 |
-| 46 | Mar4s | 2 |
-| 47 | Richard Janda | 2 |
-| 48 | Molimote | 2 |
-| 49 | 100Dteam | 2 |
-| 50 | majkaz | 1 |
-| 51 | Jakub Trojan | 1 |
-| 52 | ondrejsuchy | 1 |
-| 53 | Yakari (kleiner Indianer) | 1 |
-| 54 | Petr DlouhĂ˝ | 1 |
-| 55 | jeef | 1 |
-| 56 | mobileGEO | 1 |
-| 57 | Dundee77 | 1 |
-| 58 | StefanHRT | 1 |
-| 59 | aoer | 1 |
-| 60 | JerzyRusz | 1 |
-| 61 | VojtÄ›ch KadeĹ™Ăˇbek | 1 |
-| 62 | dvicd | 1 |
-| 63 | opendcc | 1 |
-| 64 | VasekPav | 1 |
-| 65 | honzzicek | 1 |
-| 66 | rilando | 1 |
-| 67 | Oskar555 | 1 |
-| 68 | Ondra (CZ) | 1 |
-| 69 | slukes | 1 |
-| 70 | Blekota | 1 |
-| 71 | janvarmuza | 1 |
-| 72 | JBS21 | 1 |
-| 73 | Thisik | 1 |
-| 74 | dnovy | 1 |
-| 75 | Hroch92 | 1 |
-| 76 | Bogomil Shopov - Đ‘ĐľĐłĐľ | 1 |
-| 77 | Tomas_J | 1 |
-| 78 | Fjavion | 1 |
-| 79 | Nemo02 | 1 |
-| 80 | Jakub SĂ˝ÄŤek | 1 |
-| 81 | jari-bobo | 1 |
-| 82 | PÄ›Ĺˇinka | 1 |
-| 83 | phlustik | 1 |
-| 84 | Trupiiik | 1 |
-| 85 | KniaĹş Dreptak | 1 |
-| 86 | ChlebaSeSalamem | 1 |
-| 87 | Piskvor | 1 |
-| 88 | Filip009 | 1 |
-| 89 | kubav | 1 |
-| 90 | mueschel | 1 |
-| 91 | Clonewayx | 1 |
-| 92 | VojtÄ›ch FoĹˇnĂˇr | 1 |
-| 93 | hopet | 1 |
-| 94 | mapperue | 1 |
-| 95 | uvi | 1 |
-| 96 | Malej_viktor | 1 |
-| 97 | alvinx12 | 1 |
-| 98 | JochenB | 1 |
-| 99 | matix849 | 1 |
-| 100 | Pete24 | 1 |
-| 101 | Lukas_cz | 1 |
-| 102 | Lopata007 | 1 |
-| 103 | Michal Mrowka | 1 |
-| 104 | Folklorika | 1 |
-| 105 | Hlav | 1 |
-| 106 | stoupa | 1 |
-| 107 | CELZA | 1 |
-| 108 | r00tcz | 1 |
-| 109 | sleeping_cat | 1 |
-| 110 | wopixe | 1 |
+| Pořadí | Uživatelské jméno / Editor | Lesy ČR | VLS | Bez operátora | Ostatní | Celkem |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| 1 | tkk | 0 | 4 | 172 | 384 | **560** |
+| 2 | VladaC | 0 | 156 | 8 | 306 | **470** |
+| 3 | VSA_ | 0 | 0 | 7 | 163 | **170** |
+| 4 | lenochod | 0 | 7 | 3 | 153 | **163** |
+| 5 | mahdi1234 | 0 | 4 | 14 | 62 | **80** |
+| 6 | sannorra | 0 | 10 | 57 | 7 | **74** |
+| 7 | Milancer | 0 | 1 | 11 | 57 | **69** |
+| 8 | MariĂˇn Kyral | 0 | 2 | 1 | 12 | **15** |
+| 9 | meses | 0 | 4 | 10 | 1 | **15** |
+| 10 | Spratek | 0 | 0 | 13 | 1 | **14** |
+| 11 | michalfabik | 0 | 0 | 0 | 10 | **10** |
+| 12 | Petr SlavĂ­ÄŤek | 0 | 0 | 5 | 3 | **8** |
+| 13 | Lugiaa | 0 | 0 | 3 | 5 | **8** |
+| 14 | MC79 | 0 | 0 | 1 | 6 | **7** |
+| 15 | DvornĂ˝ | 0 | 0 | 1 | 6 | **7** |
+| 16 | APneunzehn74 | 0 | 1 | 4 | 2 | **7** |
+| 17 | Kate MihĂˇlikovĂˇ | 0 | 0 | 0 | 7 | **7** |
+| 18 | Minimalis | 0 | 0 | 5 | 1 | **6** |
+| 19 | abejorro34 | 0 | 0 | 6 | 0 | **6** |
+| 20 | szydzio | 0 | 0 | 0 | 6 | **6** |
+| 21 | Milan KerĹˇlĂˇger | 0 | 2 | 1 | 2 | **5** |
+| 22 | Jiri Podhorecky | 0 | 4 | 0 | 1 | **5** |
+| 23 | pos513 | 0 | 0 | 0 | 5 | **5** |
+| 24 | majkaz_imports | 0 | 0 | 4 | 0 | **4** |
+| 25 | LiMr | 0 | 0 | 2 | 2 | **4** |
+| 26 | onovy | 0 | 0 | 1 | 3 | **4** |
+| 27 | Mirek Soukup | 0 | 0 | 1 | 2 | **3** |
+| 28 | ironspock | 0 | 0 | 1 | 2 | **3** |
+| 29 | Thartek | 0 | 0 | 0 | 3 | **3** |
+| 30 | urk | 0 | 0 | 0 | 3 | **3** |
+| 31 | m_p_13 | 0 | 0 | 1 | 1 | **2** |
+| 32 | Pathetos | 0 | 0 | 0 | 2 | **2** |
+| 33 | malenki | 0 | 0 | 2 | 0 | **2** |
+| 34 | griba | 0 | 0 | 0 | 2 | **2** |
+| 35 | filip-hejsek | 0 | 0 | 1 | 1 | **2** |
+| 36 | nmimn | 0 | 0 | 1 | 1 | **2** |
+| 37 | chisrep | 0 | 0 | 1 | 1 | **2** |
+| 38 | OndĹ™ej Lopatka | 0 | 0 | 0 | 2 | **2** |
+| 39 | Miroslav SuchĂ˝ | 0 | 0 | 1 | 1 | **2** |
+| 40 | kiwichickenmusician | 0 | 0 | 2 | 0 | **2** |
+| 41 | Ä�uro JiĹ™Ă­ | 0 | 0 | 1 | 1 | **2** |
+| 42 | xpisar | 0 | 0 | 1 | 1 | **2** |
+| 43 | Michal PolĂˇĹˇek | 0 | 0 | 1 | 1 | **2** |
+| 44 | tom3133 | 0 | 0 | 0 | 2 | **2** |
+| 45 | Pontiac_CZ | 0 | 0 | 2 | 0 | **2** |
+| 46 | Mar4s | 0 | 0 | 2 | 0 | **2** |
+| 47 | Richard Janda | 0 | 0 | 2 | 0 | **2** |
+| 48 | Molimote | 0 | 0 | 0 | 2 | **2** |
+| 49 | 100Dteam | 0 | 0 | 2 | 0 | **2** |
+| 50 | majkaz | 0 | 0 | 0 | 1 | **1** |
+| 51 | Jakub Trojan | 0 | 0 | 1 | 0 | **1** |
+| 52 | ondrejsuchy | 0 | 0 | 1 | 0 | **1** |
+| 53 | Yakari (kleiner Indianer) | 0 | 0 | 1 | 0 | **1** |
+| 54 | Petr DlouhĂ˝ | 0 | 0 | 1 | 0 | **1** |
+| 55 | jeef | 0 | 0 | 1 | 0 | **1** |
+| 56 | mobileGEO | 0 | 0 | 0 | 1 | **1** |
+| 57 | Dundee77 | 0 | 0 | 0 | 1 | **1** |
+| 58 | StefanHRT | 0 | 0 | 0 | 1 | **1** |
+| 59 | aoer | 0 | 0 | 1 | 0 | **1** |
+| 60 | JerzyRusz | 0 | 0 | 0 | 1 | **1** |
+| 61 | VojtÄ›ch KadeĹ™Ăˇbek | 0 | 0 | 0 | 1 | **1** |
+| 62 | dvicd | 0 | 0 | 1 | 0 | **1** |
+| 63 | opendcc | 0 | 0 | 1 | 0 | **1** |
+| 64 | VasekPav | 0 | 0 | 1 | 0 | **1** |
+| 65 | honzzicek | 0 | 0 | 0 | 1 | **1** |
+| 66 | rilando | 0 | 0 | 0 | 1 | **1** |
+| 67 | Oskar555 | 0 | 0 | 0 | 1 | **1** |
+| 68 | Ondra (CZ) | 0 | 0 | 1 | 0 | **1** |
+| 69 | slukes | 0 | 0 | 1 | 0 | **1** |
+| 70 | Blekota | 0 | 1 | 0 | 0 | **1** |
+| 71 | janvarmuza | 0 | 0 | 0 | 1 | **1** |
+| 72 | JBS21 | 0 | 0 | 1 | 0 | **1** |
+| 73 | Thisik | 0 | 0 | 0 | 1 | **1** |
+| 74 | dnovy | 0 | 0 | 0 | 1 | **1** |
+| 75 | Hroch92 | 0 | 0 | 1 | 0 | **1** |
+| 76 | Bogomil Shopov - Đ‘ĐľĐłĐľ | 0 | 0 | 0 | 1 | **1** |
+| 77 | Tomas_J | 0 | 0 | 0 | 1 | **1** |
+| 78 | Fjavion | 0 | 0 | 0 | 1 | **1** |
+| 79 | Nemo02 | 0 | 0 | 0 | 1 | **1** |
+| 80 | Jakub SĂ˝ÄŤek | 0 | 0 | 0 | 1 | **1** |
+| 81 | jari-bobo | 0 | 0 | 0 | 1 | **1** |
+| 82 | PÄ›Ĺˇinka | 0 | 0 | 1 | 0 | **1** |
+| 83 | phlustik | 0 | 0 | 1 | 0 | **1** |
+| 84 | Trupiiik | 0 | 0 | 1 | 0 | **1** |
+| 85 | KniaĹş Dreptak | 0 | 0 | 0 | 1 | **1** |
+| 86 | ChlebaSeSalamem | 0 | 0 | 0 | 1 | **1** |
+| 87 | Piskvor | 0 | 0 | 0 | 1 | **1** |
+| 88 | Filip009 | 0 | 0 | 0 | 1 | **1** |
+| 89 | kubav | 0 | 0 | 1 | 0 | **1** |
+| 90 | mueschel | 0 | 0 | 0 | 1 | **1** |
+| 91 | Clonewayx | 0 | 0 | 1 | 0 | **1** |
+| 92 | VojtÄ›ch FoĹˇnĂˇr | 0 | 0 | 0 | 1 | **1** |
+| 93 | hopet | 0 | 0 | 0 | 1 | **1** |
+| 94 | mapperue | 0 | 0 | 1 | 0 | **1** |
+| 95 | uvi | 0 | 0 | 1 | 0 | **1** |
+| 96 | Malej_viktor | 0 | 0 | 1 | 0 | **1** |
+| 97 | alvinx12 | 0 | 0 | 0 | 1 | **1** |
+| 98 | JochenB | 0 | 0 | 0 | 1 | **1** |
+| 99 | matix849 | 0 | 0 | 1 | 0 | **1** |
+| 100 | Pete24 | 0 | 0 | 1 | 0 | **1** |
+| 101 | Lukas_cz | 0 | 0 | 0 | 1 | **1** |
+| 102 | Lopata007 | 0 | 0 | 0 | 1 | **1** |
+| 103 | Michal Mrowka | 0 | 0 | 1 | 0 | **1** |
+| 104 | Folklorika | 0 | 0 | 0 | 1 | **1** |
+| 105 | Hlav | 0 | 0 | 1 | 0 | **1** |
+| 106 | stoupa | 0 | 0 | 1 | 0 | **1** |
+| 107 | CELZA | 0 | 0 | 1 | 0 | **1** |
+| 108 | r00tcz | 0 | 0 | 1 | 0 | **1** |
+| 109 | sleeping_cat | 0 | 0 | 0 | 1 | **1** |
+| 110 | wopixe | 0 | 0 | 1 | 0 | **1** |
