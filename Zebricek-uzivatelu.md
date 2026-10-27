@@ -4,7 +4,7 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 
 | Pořadí | Uživatel | Lesy ČR | VLS | Městské lesy | NP & CHKO | KČT | Bez operátora | Ostatní | Celkem |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | tkk | 284 | 5 | 3 | 58 | 26 | 175 | 12 | **563** |
+| 1 | tkk | 287 | 5 | 3 | 58 | 26 | 175 | 12 | **566** |
 | 2 | VladaC | 148 | 162 | 7 | 113 | 0 | 8 | 32 | **470** |
 | 3 | VSA_ | 148 | 0 | 3 | 11 | 1 | 7 | 0 | **170** |
 | 4 | lenochod | 111 | 7 | 1 | 36 | 0 | 3 | 5 | **163** |
@@ -14,8 +14,8 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 | 8 | Marián Kyral | 10 | 2 | 0 | 0 | 0 | 1 | 2 | **15** |
 | 9 | meses | 1 | 4 | 0 | 0 | 0 | 10 | 0 | **15** |
 | 10 | Spratek | 1 | 0 | 0 | 0 | 0 | 13 | 0 | **14** |
-| 11 | Dvorný | 9 | 0 | 0 | 0 | 1 | 1 | 1 | **12** |
-| 12 | michalfabik | 2 | 8 | 0 | 0 | 0 | 0 | 0 | **10** |
+| 11 | michalfabik | 2 | 8 | 0 | 0 | 0 | 0 | 0 | **10** |
+| 12 | Dvorný | 6 | 0 | 0 | 0 | 1 | 1 | 1 | **9** |
 | 13 | Petr Slavíček | 2 | 0 | 0 | 0 | 0 | 5 | 1 | **8** |
 | 14 | Lugiaa | 4 | 0 | 0 | 0 | 0 | 3 | 1 | **8** |
 | 15 | MC79 | 5 | 0 | 0 | 0 | 1 | 1 | 0 | **7** |
