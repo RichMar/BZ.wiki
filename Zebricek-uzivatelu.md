@@ -11,7 +11,7 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 | 5 | mahdi1234 | 60 | 4 | 0 | 1 | 0 | 7 | 1 | **73** |
 | 6 | sannorra | 0 | 10 | 0 | 6 | 0 | 54 | 1 | **71** |
 | 7 | Milancer | 13 | 1 | 0 | 28 | 12 | 10 | 1 | **65** |
-| 8 | Marián Kyral | 10 | 2 | 0 | 0 | 0 | 1 | 2 | **15** |
+| 8 | Marián Kyral | 10 | 2 | 0 | 0 | 0 | 1 | 3 | **16** |
 | 9 | meses | 1 | 4 | 0 | 0 | 0 | 10 | 0 | **15** |
 | 10 | Spratek | 1 | 0 | 0 | 0 | 0 | 13 | 0 | **14** |
 | 11 | michalfabik | 2 | 8 | 0 | 0 | 0 | 0 | 0 | **10** |
