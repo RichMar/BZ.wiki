@@ -9,7 +9,7 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 | 3 | lenochod | 129 | 9 | 1 | 36 | 0 | 3 | 5 | **183** |
 | 4 | VSA_ | 154 | 0 | 3 | 10 | 1 | 7 | 0 | **175** |
 | 5 | mahdi1234 | 60 | 4 | 0 | 1 | 0 | 7 | 1 | **73** |
-| 6 | sannorra | 0 | 10 | 0 | 6 | 0 | 54 | 1 | **71** |
+| 6 | sannorra | 0 | 10 | 0 | 6 | 0 | 54 | 2 | **72** |
 | 7 | Milancer | 13 | 1 | 0 | 28 | 12 | 10 | 1 | **65** |
 | 8 | Marián Kyral | 10 | 2 | 0 | 0 | 0 | 1 | 3 | **16** |
 | 9 | meses | 1 | 4 | 0 | 0 | 0 | 10 | 0 | **15** |
