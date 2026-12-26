@@ -7,7 +7,7 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 | 1 | tkk | 287 | 5 | 3 | 58 | 26 | 171 | 12 | **562** |
 | 2 | VladaC | 147 | 162 | 7 | 113 | 0 | 8 | 32 | **469** |
 | 3 | lenochod | 129 | 9 | 1 | 36 | 0 | 3 | 5 | **183** |
-| 4 | VSA_ | 154 | 0 | 3 | 10 | 1 | 7 | 0 | **175** |
+| 4 | VSA_ | 153 | 0 | 3 | 10 | 1 | 7 | 0 | **174** |
 | 5 | mahdi1234 | 60 | 4 | 0 | 1 | 0 | 7 | 1 | **73** |
 | 6 | sannorra | 0 | 10 | 0 | 6 | 0 | 54 | 2 | **72** |
 | 7 | Milancer | 13 | 1 | 0 | 28 | 12 | 10 | 1 | **65** |
@@ -112,3 +112,4 @@ Tento žebříček automaticky sleduje přispěvatele bodů záchrany rozdělen�
 | 106 | r00tcz | 0 | 0 | 0 | 0 | 0 | 1 | 0 | **1** |
 | 107 | sleeping_cat | 1 | 0 | 0 | 0 | 0 | 0 | 0 | **1** |
 | 108 | wopixe | 0 | 0 | 0 | 0 | 0 | 1 | 0 | **1** |
+| 109 | vojtechzaboril | 1 | 0 | 0 | 0 | 0 | 0 | 0 | **1** |
